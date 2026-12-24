@@ -133,7 +133,7 @@ main > * { max-width: 1480px; margin-inline: auto; }
 @keyframes belt { to { transform: translateX(-100%); } }
 
 /* Feature cards */
-.bento { display: grid; grid-template-columns: 1fr 1fr .92fr; gap: 14px; }
+.bento { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
 .feature { overflow: hidden; display: flex; flex-direction: column; }
 .feature img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: top; border-bottom: 1px solid var(--line); }
 .feature > div, .totals { padding: 18px 20px 22px; }
@@ -141,6 +141,9 @@ main > * { max-width: 1480px; margin-inline: auto; }
 .kind .i { box-sizing: content-box; width: 18px; height: 18px; padding: 7px; border-radius: 9px; background: var(--lime); color: var(--on-lime); }
 .sub { color: var(--soft); margin: 3px 0 10px; }
 .feature .go, .totals .go { display: inline-block; margin-top: 12px; }
+.feature > div { display: flex; flex-direction: column; align-items: flex-start; flex: 1; }
+.feature .go, .soon { margin-top: auto; padding-top: 12px; }
+.soon { color: var(--soft); font-size: .9375rem; }
 .totals { display: flex; flex-direction: column; }
 .totals dl { flex: 1; display: grid; align-content: space-evenly; }
 .totals dl div { padding: 10px 0; }
@@ -237,7 +240,9 @@ dialog::backdrop { background: rgb(5 7 4 / .86); }
 @media (max-width: 1240px) {
   .hero { grid-template-columns: minmax(0, 1fr); }
   .bento { grid-template-columns: 1fr 1fr; }
-  .totals { grid-column: 1 / -1; }
+  .totals { grid-column: 1 / -1; order: 1; }
+  .feature:last-child { grid-column: 1 / -1; flex-direction: row; }
+  .feature:last-child img { width: 50%; border-bottom: 0; }
   .totals dl { grid-template-columns: repeat(3, 1fr); gap: 20px; }
   .totals dl div + div { border-top: 0; }
   .two { grid-template-columns: 1fr; gap: 18px; }
@@ -268,6 +273,8 @@ dialog::backdrop { background: rgb(5 7 4 / .86); }
 @media (max-width: 640px) {
   .bento, .totals dl { grid-template-columns: minmax(0, 1fr); gap: 14px; }
   .totals dl { gap: 0; }
+  .feature:last-child { flex-direction: column; }
+  .feature:last-child img { width: 100%; }
   .totals dl div + div { border-top: 1px solid var(--line); }
   .strip { flex-wrap: wrap; }
   .strip h2 { margin-right: auto; }
