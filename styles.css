@@ -242,7 +242,7 @@ dialog::backdrop { background: rgb(5 7 4 / .86); }
   .bento { grid-template-columns: 1fr 1fr; }
   .totals { grid-column: 1 / -1; order: 1; }
   .feature:last-child { grid-column: 1 / -1; flex-direction: row; }
-  .feature:last-child img { width: 50%; border-bottom: 0; }
+  .feature:last-child img { width: 50%; border-bottom: 0; align-self: center; }
   .totals dl { grid-template-columns: repeat(3, 1fr); gap: 20px; }
   .totals dl div + div { border-top: 0; }
   .two { grid-template-columns: 1fr; gap: 18px; }
