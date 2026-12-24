@@ -8,12 +8,14 @@ can bring to their business: methods first, results second.
 
 | File | What it is |
 |---|---|
-| `index.html` | The whole site: hero, services, method, results, experience, contact |
-| `styles.css` | All styling (light grey + lime green, from the inspiration design) |
-| `script.js` | Mobile menu, scroll reveal, parallax, depth cursor, proof lightbox |
+| `index.html` | The whole site: hero with the lead sheet (method), work, workflows, services, about, contact |
+| `styles.css` | All styling. Colours are at the top of the file |
+| `script.js` | Phone menu, lead sheet steps, workflow list, screenshot viewer |
 | `assets/george-photo.jpg` | Hero photo |
 | `assets/george-fernando-resume.pdf` | CV linked from the "Download CV" button |
-| `assets/proof-*.png` / `assets/proof-*.jpg` | Case-study proof screenshots (open when a project card is clicked) |
+| `assets/web/` | Compressed images the page uses, including `george.webp` |
+| `assets/proof-*` | Original screenshots |
+| `assets/share.png` | Preview picture shown when the link is shared |
 
 ## Preview it on your PC
 
@@ -47,8 +49,8 @@ Then open http://localhost:8000 in your browser.
 ## Editing the content
 
 - **Text, rates, links:** edit `index.html` directly.
-- **Colors:** change the values at the top of `styles.css` (`--green`, `--ink`, `--bg`).
-- **Photo:** replace `assets/george-photo.jpg` with a new photo of the same name.
+- **Colors:** change the values at the top of `styles.css` (`--ink`, `--mark`, `--paper`).
+- **Photo:** replace `george.webp` and `george-small.webp` in `assets/web/`.
 - **CV:** replace `assets/george-fernando-resume.pdf` with a new resume of the same name.
 
 ## Facts used on the site (all verified)
