@@ -8,9 +8,9 @@ can bring to their business: methods first, results second.
 
 | File | What it is |
 |---|---|
-| `index.html` | The whole site: hero with the lead sheet (method), work, workflows, services, about, contact |
+| `index.html` | The whole site: sidebar, home dashboard with the lead sheet, lead lists, websites, workflows, services, about, contact |
 | `styles.css` | All styling. Colours are at the top of the file |
-| `script.js` | Phone menu, lead sheet steps, workflow list, screenshot viewer |
+| `script.js` | Phone menu, dark and light switch, client list, lead sheet steps, workflow list, screenshot viewer |
 | `assets/george-photo.jpg` | Hero photo |
 | `assets/george-fernando-resume.pdf` | CV linked from the "Download CV" button |
 | `assets/web/` | Compressed images the page uses, including `george.webp` |
@@ -49,7 +49,7 @@ Then open http://localhost:8000 in your browser.
 ## Editing the content
 
 - **Text, rates, links:** edit `index.html` directly.
-- **Colors:** change the values at the top of `styles.css` (`--ink`, `--mark`, `--paper`).
+- **Colors:** change the values at the top of `styles.css` (`--bg`, `--panel`, `--lime`; the light version is right below).
 - **Photo:** replace `george.webp` and `george-small.webp` in `assets/web/`.
 - **CV:** replace `assets/george-fernando-resume.pdf` with a new resume of the same name.
 

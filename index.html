@@ -14,47 +14,59 @@
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="theme-color" content="#eef5ec">
+  <meta name="theme-color" content="#0c0f0a">
+  <script>try{if(localStorage.theme==="light")document.documentElement.dataset.theme="light"}catch(e){}</script>
   <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
   <link rel="preload" href="assets/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
 </head>
-<body id="top">
+<body>
+  <svg class="sprite" aria-hidden="true"><symbol id="home" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8v10h-6v-6H9v6H3z"/></symbol><symbol id="folder" viewBox="0 0 24 24"><path d="M3 6h6l2 3h10v10H3z"/></symbol><symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></symbol><symbol id="flow" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><path d="M10 6.500h5a2.500 2.500 0 0 1 2.500 2.500v5"/></symbol><symbol id="layers" viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5zM3 13l9 5 9-5"/></symbol><symbol id="user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4.500"/><path d="M4 21c1-5 4-6.500 8-6.500s7 1.500 8 6.500"/></symbol><symbol id="chat" viewBox="0 0 24 24"><path d="M4 20l1.500-4.500A8 8 0 1 1 8.500 19z"/></symbol><symbol id="mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M4 7l8 6 8-6"/></symbol><symbol id="linkedin" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 11v6M8 7.500v.01M12 17v-6M12 13.500c0-3 4.500-3 4.500 0V17"/></symbol><symbol id="facebook" viewBox="0 0 24 24"><path d="M14 21v-8h3l.5-3.500H14V7.500c0-1 .5-2 2-2h1.500V2.600C14 2 10.500 3 10.500 7v2.500H7.500V13h3v8"/></symbol><symbol id="theme" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3v18a9 9 0 0 0 0-18z" fill="currentColor"/></symbol><symbol id="search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M16.500 16.500L21 21"/></symbol><symbol id="list" viewBox="0 0 24 24"><path d="M9 6h12M9 12h12M9 18h12M4 6h.01M4 12h.01M4 18h.01"/></symbol><symbol id="check" viewBox="0 0 24 24"><path d="M12 22s8-3.600 8-10V5.200L12 2 4 5.200V12c0 6.400 8 10 8 10zM8.500 11.800l2.400 2.400 4.400-4.800"/></symbol><symbol id="chart" viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M21 20H3"/></symbol><symbol id="pause" viewBox="0 0 24 24"><path d="M9 6v12M15 6v12"/></symbol><symbol id="play" viewBox="0 0 24 24"><path d="M8 5l11 7-11 7z"/></symbol><symbol id="down" viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></symbol></svg>
   <a class="skip" href="#main">Skip to content</a>
 
-  <header class="top">
-    <div class="wrap">
-      <a class="name" href="#top">George Fernando</a>
-      <button type="button" class="menu" aria-expanded="false">Menu</button>
+  <!-- ============ SIDEBAR (top bar on phones) ============ -->
+  <header class="side">
+    <a class="me" href="#top">
+      <img src="assets/web/george-small.webp" width="160" height="160" alt="">
+      <span><b>George Fernando</b><small>Lead generation and automation</small></span>
+    </a>
+    <button type="button" class="menu" aria-expanded="false">Menu</button>
+    <div class="drawer">
+      <div class="social">
+        <a href="https://www.linkedin.com/in/george-fernando-32041b271/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="i" aria-hidden="true"><use href="#linkedin"/></svg></a>
+        <a href="https://www.facebook.com/profile.php?id=100018968779261" target="_blank" rel="noopener" aria-label="Facebook"><svg class="i" aria-hidden="true"><use href="#facebook"/></svg></a>
+        <a href="mailto:jezfernando1233@gmail.com" aria-label="Email"><svg class="i" aria-hidden="true"><use href="#mail"/></svg></a>
+        <button type="button" class="theme" aria-label="Switch between dark and light"><svg class="i" aria-hidden="true"><use href="#theme"/></svg></button>
+      </div>
       <nav aria-label="Main">
-        <a href="#results">Work</a>
-        <a href="#workflows">Workflows</a>
-        <a href="#services">Services</a>
-        <a href="#experience">About</a>
+      <a href="#top"><svg class="i" aria-hidden="true"><use href="#home"/></svg>Home</a>
+      <a href="#results"><svg class="i" aria-hidden="true"><use href="#folder"/></svg>Lead lists</a>
+      <a href="#websites"><svg class="i" aria-hidden="true"><use href="#globe"/></svg>Websites and SEO</a>
+      <a href="#workflows"><svg class="i" aria-hidden="true"><use href="#flow"/></svg>Workflows</a>
+      <a href="#services"><svg class="i" aria-hidden="true"><use href="#layers"/></svg>Services</a>
+      <a href="#experience"><svg class="i" aria-hidden="true"><use href="#user"/></svg>About</a>
+      <a href="#contact"><svg class="i" aria-hidden="true"><use href="#chat"/></svg>Contact</a>
       </nav>
-      <a class="btn main" href="#contact">Contact me</a>
+      <p class="avail"><b>Available now</b>From $6/hour, full-time or part-time. Butuan City, Philippines.</p>
     </div>
   </header>
 
   <main id="main">
-    <!-- ============ HERO + METHOD ============ -->
-    <section class="hero">
-      <div class="wrap">
-        <div>
-          <h1>I find the customers your business needs.</h1>
-          <p class="lead">I research your market, find the real decision-makers, check every contact, and automate the follow-up with n8n and AI. Your team talks to real people, not dead lists.</p>
+    <!-- ============ HOME ============ -->
+    <section class="home" id="top">
+      <div class="hero">
+        <div class="pitch">
+          <h1>I find the <em>customers</em> your business needs.</h1>
+          <p class="lead">I research your market, find the real decision-makers, check every contact, and automate the follow-up with n8n and AI.</p>
           <div class="actions">
-            <a class="btn main" href="#contact">Contact me</a>
-            <a class="btn" href="assets/george-fernando-resume.pdf" download>Download CV (PDF)</a>
+            <a class="btn main" href="#contact"><svg class="i" aria-hidden="true"><use href="#chat"/></svg>Contact me</a>
+            <a class="btn" href="assets/george-fernando-resume.pdf" download><svg class="i" aria-hidden="true"><use href="#down"/></svg>Download CV</a>
           </div>
-          <div class="who">
-            <img src="assets/web/george-small.webp" width="160" height="160" alt="George Fernando">
-            <p>George Fernando, Butuan City, Philippines<span>Available now, full-time or part-time, from $6/hour</span></p>
-          </div>
+          <p class="note">Online since 2020. 100% Job Success on Upwork, with 3,718 hours worked.</p>
         </div>
 
-        <div class="book" id="method" data-step="2">
-          <div class="book-top"><b>Sample list</b><span class="count" aria-live="polite">4 good, 2 removed</span></div>
+        <div class="book panel" id="method" data-step="2">
+          <div class="book-top"><b>Sample: messy list to clean leads</b><span class="count" aria-live="polite">4 good, 2 removed</span></div>
           <div class="rows">
             <table>
               <thead><tr><th scope="col">Contact</th><th scope="col">Email</th><th scope="col"><span class="s1">Status</span><span class="s2">Status</span><span class="s3">Phone and size</span></th></tr></thead>
@@ -77,23 +89,51 @@
           <p class="explain" aria-live="polite">I check each contact: right person, real email, business still open. Duplicates come out, and a bounced email gets another try.</p>
         </div>
       </div>
-      <div class="facts">
-        <div class="wrap"><ul>
-          <li><b>43,000+ contacts</b> researched for two clients</li>
-          <li><b>100% Job Success</b> on Upwork, with 3,718 hours worked</li>
-          <li><b>Online since 2020</b> in data, lead research and SEO</li>
-        </ul></div>
+
+      <div class="panel strip">
+        <h2>Clients and projects</h2>
+        <button type="button" class="pause" aria-label="Pause the moving list"><svg class="i" aria-hidden="true"><use href="#pause"/></svg></button>
+        <div class="belt"><ul><li>BrokerBlocks</li><li>Quality SIRvice</li><li>LPS China</li><li>Pallet Guys</li><li>Supreme Garage Door</li><li>Superpower Planner</li><li>Daisy Disposal</li><li>Intelligent.com</li><li>RICKZ Laptops &amp; Gadgets</li><li>Dr. Gamallo Clinic</li></ul><ul aria-hidden="true"><li>BrokerBlocks</li><li>Quality SIRvice</li><li>LPS China</li><li>Pallet Guys</li><li>Supreme Garage Door</li><li>Superpower Planner</li><li>Daisy Disposal</li><li>Intelligent.com</li><li>RICKZ Laptops &amp; Gadgets</li><li>Dr. Gamallo Clinic</li></ul></div>
+      </div>
+
+      <div class="bento">
+        <article class="panel feature">
+          <img src="assets/web/site-gamallo.webp" width="1373" height="868" alt="Dr. Gamallo clinic website home page">
+          <div>
+            <p class="kind"><svg class="i" aria-hidden="true"><use href="#globe"/></svg>Website preview</p>
+            <h3>Dr. Gamallo Clinic</h3>
+            <p class="sub">Medical aesthetics, Butuan City</p>
+            <p>An 11-page site with services, pricing, the doctor’s story, reviews and booking, ready to move to the clinic’s own domain.</p>
+            <a class="go" href="https://dr-gamallo-clinic-preview.vercel.app" target="_blank" rel="noopener">Visit the clinic site</a>
+          </div>
+        </article>
+        <article class="panel feature">
+          <img src="assets/web/site-rickz.webp" width="1373" height="868" alt="RICKZ Laptops and Gadgets store home page">
+          <div>
+            <p class="kind"><svg class="i" aria-hidden="true"><use href="#globe"/></svg>Online store preview</p>
+            <h3>RICKZ Laptops &amp; Gadgets</h3>
+            <p class="sub">Computer shop with 3 branches</p>
+            <p>20 products with real prices, monthly terms, repair booking and ordering through Messenger.</p>
+            <a class="go" href="https://rickz-laptops-gadgets.vercel.app" target="_blank" rel="noopener">Visit the store</a>
+          </div>
+        </article>
+        <article class="panel totals">
+          <p class="kind"><svg class="i" aria-hidden="true"><use href="#chart"/></svg>Records built</p>
+          <dl>
+            <div><dt>30,000</dt><dd>real estate team records for BrokerBlocks</dd></div>
+            <div><dt>13,000</dt><dd>school and college contacts for Quality SIRvice</dd></div>
+            <div><dt>7,000+</dt><dd>emails verified by my n8n pipeline</dd></div>
+          </dl>
+          <a class="go" href="#results">See how I built them</a>
+        </article>
       </div>
     </section>
 
-    <!-- ============ WORK ============ -->
+    <!-- ============ LEAD LISTS ============ -->
     <section class="sec" id="results">
-      <div class="wrap">
-        <div class="head">
-          <h2>Lead lists I have built</h2>
-          <p class="lead">Open any job to see the problem, what I did, and the result.</p>
-        </div>
-        <div class="ledger">
+      <h2>Lead lists I have built</h2>
+      <p class="lead">Open any job to see the problem, what I did, and the result.</p>
+      <div class="ledger">
           <details open>
             <summary><h3>BrokerBlocks</h3><span>Real estate teams across the US and Canada</span><span class="figure">30,000 team records</span><i class="plus" aria-hidden="true"></i></summary>
             <div class="story">
@@ -146,23 +186,13 @@
             </div>
           </details>
         </div>
+    </section>
 
-        <h2 class="sub">Websites and SEO</h2>
-        <div class="sites">
-          <article>
-            <a class="pic" href="https://dr-gamallo-clinic-preview.vercel.app" target="_blank" rel="noopener"><img src="assets/web/site-gamallo.webp" width="1373" height="868" loading="lazy" alt="Dr. Gamallo clinic website home page"></a>
-            <h3>Dr. Gamallo Medical Aesthetics and Wellness Clinic</h3>
-            <p>An 11-page preview site for a doctor-led clinic in Butuan City: services, pricing, the doctor’s story, reviews and booking. It is ready to move to the clinic’s own domain. December 2026.</p>
-            <a class="live" href="https://dr-gamallo-clinic-preview.vercel.app" target="_blank" rel="noopener">Visit the clinic site</a>
-          </article>
-          <article>
-            <a class="pic" href="https://rickz-laptops-gadgets.vercel.app" target="_blank" rel="noopener"><img src="assets/web/site-rickz.webp" width="1373" height="868" loading="lazy" alt="RICKZ Laptops and Gadgets store home page"></a>
-            <h3>RICKZ Laptops &amp; Gadgets</h3>
-            <p>A preview online store for a computer shop with 3 branches that customers could only find on Facebook. It has 20 products with real prices, monthly terms, repair booking and ordering through Messenger. December 2026.</p>
-            <a class="live" href="https://rickz-laptops-gadgets.vercel.app" target="_blank" rel="noopener">Visit the store</a>
-          </article>
-        </div>
-        <div class="ledger">
+    <!-- ============ WEBSITES AND SEO ============ -->
+    <section class="sec" id="websites">
+      <h2>Websites and SEO</h2>
+      <p class="lead">Sites I built, pages I ranked, and the Search Console numbers behind them.</p>
+      <div class="ledger">
           <details>
             <summary><h3>Pallet Guys</h3><span>SEO for an existing website</span><span class="figure">4.78K clicks from Google</span><i class="plus" aria-hidden="true"></i></summary>
             <div class="story">
@@ -251,17 +281,13 @@
             </div>
           </details>
         </div>
-      </div>
     </section>
 
     <!-- ============ WORKFLOWS ============ -->
-    <section class="sec white" id="workflows">
-      <div class="wrap">
-        <div class="head">
-          <h2>n8n workflows I built</h2>
-          <p class="lead">Eight automations for finding leads, checking them and following up. Pick one to see how it works.</p>
-        </div>
-        <div class="flows">
+    <section class="sec" id="workflows">
+      <h2>n8n workflows I built</h2>
+      <p class="lead">Eight automations for finding leads, checking them and following up. Pick one to see how it works.</p>
+      <div class="flows">
           <button type="button" id="wf-email-bounce" aria-controls="p1" aria-expanded="true">Email Sender and Bounce Checker<small>3 connected workflows</small></button>
           <div class="flow" id="p1">
             <h3>Email Sender and Bounce Checker</h3>
@@ -367,36 +393,31 @@
             </div>
           </div>
         </div>
-      </div>
     </section>
 
     <!-- ============ SERVICES ============ -->
     <section class="sec" id="services">
-      <div class="wrap">
-        <div class="head">
-          <h2>What I can do for you</h2>
-          <p class="lead">Hire me for one of these, or for the whole path from first search to follow-up.</p>
+      <h2>What I can do for you</h2>
+      <p class="lead">Hire me for one of these, or for the whole path from first search to follow-up.</p>
+      <div class="services">
+          <div><svg class="i" aria-hidden="true"><use href="#search"/></svg><h3>Lead research</h3><p>I find the businesses that need what you sell, and the owner or decision-maker in each one.</p><a href="#wf-research-engine">See the workflow that scores websites for fit</a></div>
+          <div><svg class="i" aria-hidden="true"><use href="#list"/></svg><h3>List building</h3><p>Clean, organized lists built for your market and your offer, ready for your sales team or CRM.</p><a href="#wf-lead-intake">See the workflow that removes duplicates</a></div>
+          <div><svg class="i" aria-hidden="true"><use href="#check"/></svg><h3>Enrichment and verification</h3><p>Missing emails, phones and company details filled in. Automation tests the emails, and I review the results.</p><a href="#wf-email-bounce">See the workflow that tests emails</a></div>
+          <div><svg class="i" aria-hidden="true"><use href="#globe"/></svg><h3>SEO and website management</h3><p>WordPress sites, on-page and technical SEO, and pages that bring in traffic, measured in Search Console.</p><a href="#websites">See the websites and SEO work</a></div>
         </div>
-        <div class="services">
-          <div><h3>Lead research</h3><p>I find the businesses that need what you sell, and the owner or decision-maker in each one.</p><a href="#wf-research-engine">See the workflow that scores websites for fit</a></div>
-          <div><h3>List building</h3><p>Clean, organized lists built for your market and your offer, ready for your sales team or CRM.</p><a href="#wf-lead-intake">See the workflow that removes duplicates</a></div>
-          <div><h3>Enrichment and verification</h3><p>Missing emails, phones and company details filled in. Automation tests the emails, and I review the results.</p><a href="#wf-email-bounce">See the workflow that tests emails</a></div>
-          <div><h3>SEO and website management</h3><p>WordPress sites, on-page and technical SEO, and pages that bring in traffic, measured in Search Console.</p><a href="#results">See the websites and SEO work</a></div>
-        </div>
-      </div>
     </section>
 
     <!-- ============ ABOUT ============ -->
-    <section class="sec white" id="experience">
-      <div class="wrap about">
-        <div>
+    <section class="sec" id="experience">
+      <h2>From data annotation to lead systems</h2>
+      <p class="lead">I built one skill on the next: data, SEO outreach, websites, lead research, and now automation. I hold a BS in Biology from Caraga State University.</p>
+      <div class="about">
+        <div class="panel portrait">
           <img src="assets/web/george.webp" width="900" height="900" loading="lazy" alt="Portrait of George Fernando">
-          <p class="tools"><b>Tools I use every day:</b> LinkedIn, RocketReach, n8n, Google Sheets, GoHighLevel, ChatGPT, Claude and WordPress.</p>
+          <div><h3>Tools I use every day</h3>
+          <ul class="chips"><li>LinkedIn</li><li>RocketReach</li><li>n8n</li><li>Google Sheets</li><li>GoHighLevel</li><li>ChatGPT</li><li>Claude</li><li>WordPress</li></ul></div>
         </div>
-        <div>
-          <h2>From data annotation to lead systems</h2>
-          <p class="lead">I started online in 2020 and built one skill on the next: data, SEO outreach, websites, lead research, and now automation. I hold a BS in Biology from Caraga State University.</p>
-          <ol class="time">
+        <ol class="time">
             <li><span>2026</span><div><b>LPS China</b><span>Lead research and outreach to property developers</span></div></li>
             <li><span>2025</span><div><b>Amazing VA Partners (SG Innovative)</b><span>SEO and Website Manager at a VA staffing agency</span></div></li>
             <li><span>2024 to 2026</span><div><b>BrokerBlocks</b><span>Lead Researcher, 30,000 team records</span></div></li>
@@ -405,33 +426,28 @@
             <li><span>2021</span><div><b>Intelligent.com</b><span>SEO backlink outreach and cold email</span></div></li>
             <li><span>2020</span><div><b>RemoteTask</b><span>Data Annotator, my first online work</span></div></li>
           </ol>
-        </div>
       </div>
     </section>
-  </main>
 
-  <!-- ============ CONTACT ============ -->
-  <section class="contact" id="contact">
-    <div class="wrap">
+    <!-- ============ CONTACT ============ -->
+    <section class="sec contact" id="contact">
       <div>
         <h2>Tell me who you want to reach.</h2>
-        <p class="lead">Send me your market and your offer, and I will show you the leads I can find. I reply within one business day.</p>
+        <p>Send me your market and your offer, and I will show you the leads I can find. I reply within one business day.</p>
         <div class="actions">
-          <a class="btn main" href="mailto:jezfernando1233@gmail.com?subject=Lead%20generation%20help">Email me</a>
-          <a class="btn" href="https://wa.me/639763563103" target="_blank" rel="noopener">Message me on WhatsApp</a>
+          <a class="btn main" href="mailto:jezfernando1233@gmail.com?subject=Lead%20generation%20help"><svg class="i" aria-hidden="true"><use href="#mail"/></svg>Email me</a>
+          <a class="btn" href="https://wa.me/639763563103" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#chat"/></svg>WhatsApp me</a>
         </div>
       </div>
       <dl>
-        <div><dt>Email</dt><dd><a href="mailto:jezfernando1233@gmail.com">jezfernando1233@gmail.com</a><button type="button" class="copy" aria-live="polite">Copy</button></dd></div>
+        <div><dt>Email</dt><dd><a href="mailto:jezfernando1233@gmail.com">jezfernando1233@gmail.com</a> <button type="button" class="copy">Copy</button></dd></div>
         <div><dt>WhatsApp</dt><dd><a href="https://wa.me/639763563103" target="_blank" rel="noopener">+63 976 356 3103</a></dd></div>
-        <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/george-fernando-32041b271/" target="_blank" rel="noopener">George Fernando</a></dd></div>
-        <div><dt>Facebook</dt><dd><a href="https://www.facebook.com/profile.php?id=100018968779261" target="_blank" rel="noopener">George Fern</a></dd></div>
-        <div><dt>Rate</dt><dd>From $6/hour, full-time or part-time</dd></div>
-        <div><dt>Location</dt><dd>Butuan City, Philippines, working remotely worldwide</dd></div>
+        <div><dt>Rate</dt><dd>From $6/hour</dd></div>
+        <div><dt>Location</dt><dd>Butuan City, Philippines. Remote, worldwide</dd></div>
       </dl>
-    </div>
-    <footer><div class="wrap">© 2026 George Fernando</div></footer>
-  </section>
+    </section>
+    <footer>© 2026 George Fernando</footer>
+  </main>
 
   <dialog aria-label="Screenshot">
     <div class="bar">

@@ -1,11 +1,11 @@
-// George Fernando portfolio: menu, lead sheet, workflow list, screenshot viewer.
+// George Fernando portfolio: menu, theme, client list, lead sheet, workflow list, screenshot viewer.
 (function () {
   var $ = function (s, r) { return (r || document).querySelector(s); };
   var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
   var reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   // Phone menu
-  var menu = $(".menu"), nav = $(".top nav");
+  var menu = $(".menu"), nav = $(".drawer");
   function setMenu(open) {
     nav.classList.toggle("open", open);
     menu.setAttribute("aria-expanded", open);
@@ -13,6 +13,34 @@
   }
   menu.addEventListener("click", function () { setMenu(!nav.classList.contains("open")); });
   nav.addEventListener("click", function (e) { if (e.target.closest("a")) setMenu(false); });
+
+  // Mark the section being read in the sidebar
+  var links = $$(".side nav a");
+  var seen = new IntersectionObserver(function (es) {
+    es.forEach(function (e) {
+      if (!e.isIntersecting) return;
+      links.forEach(function (a) {
+        if (a.getAttribute("href") === "#" + e.target.id) a.setAttribute("aria-current", "true");
+        else a.removeAttribute("aria-current");
+      });
+    });
+  }, { rootMargin: "-30% 0px -65% 0px" });
+  $$("main > section").forEach(function (s) { seen.observe(s); });
+
+  // Dark or light, remembered on this device
+  $(".theme").addEventListener("click", function () {
+    var root = document.documentElement, light = root.dataset.theme !== "light";
+    if (light) root.dataset.theme = "light"; else delete root.dataset.theme;
+    try { localStorage.theme = light ? "light" : "dark"; } catch (e) {}
+  });
+
+  // Moving client list
+  var pause = $(".pause"), belt = $(".belt");
+  pause.addEventListener("click", function () {
+    var off = belt.classList.toggle("off");
+    pause.setAttribute("aria-label", off ? "Move the list" : "Pause the moving list");
+    $("use", pause).setAttribute("href", off ? "#play" : "#pause");
+  });
 
   // Lead sheet: the four steps of the method
   var book = $(".book"), explain = $(".explain"), steps = $$(".steps button");
@@ -46,7 +74,7 @@
   flowBtns.forEach(function (b) {
     b.addEventListener("click", function () {
       openFlow(b, true);
-      if (!wide.matches && b.getBoundingClientRect().top < 62) b.scrollIntoView();
+      if (!wide.matches && b.getBoundingClientRect().top < 70) b.scrollIntoView();
     });
   });
   openFlow(flowBtns[0]);
